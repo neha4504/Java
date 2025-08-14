@@ -1,0 +1,31 @@
+amount,date,category,description,type
+3500.000000,2025-07-14,Salary,Monthly salary,INCOME
+3500.000000,2025-08-14,Salary,Monthly salary,INCOME
+500.000000,2025-07-31,Freelance,Website design project,INCOME
+100.000000,2025-08-09,Gift,Birthday gift from mom,INCOME
+50.000000,2025-07-14,Interest,Bank account interest,INCOME
+1200.000000,2025-08-11,Housing,Monthly rent,EXPENSE
+85.500000,2025-08-09,Utilities,Electricity bill,EXPENSE
+65.000000,2025-08-10,Utilities,Water bill,EXPENSE
+45.000000,2025-08-08,Utilities,Internet bill,EXPENSE
+55.750000,2025-08-12,Transportation,Gas,EXPENSE
+120.300000,2025-08-07,Food,Grocery shopping,EXPENSE
+65.250000,2025-08-11,Food,Grocery shopping,EXPENSE
+35.480000,2025-08-13,Food,Takeout dinner,EXPENSE
+10.990000,2025-08-10,Entertainment,Movie streaming subscription,EXPENSE
+45.000000,2025-08-07,Entertainment,Concert tickets,EXPENSE
+120.000000,2025-08-04,Healthcare,Doctor visit,EXPENSE
+35.990000,2025-08-06,Healthcare,Prescription medication,EXPENSE
+89.500000,2025-08-09,Shopping,New shoes,EXPENSE
+150.000000,2025-08-02,Shopping,Clothes,EXPENSE
+20.000000,2025-08-12,Personal Care,Haircut,EXPENSE
+1200.000000,2025-07-05,Housing,Monthly rent,EXPENSE
+80.250000,2025-07-08,Utilities,Electricity bill,EXPENSE
+60.000000,2025-07-09,Utilities,Water bill,EXPENSE
+45.000000,2025-07-10,Utilities,Internet bill,EXPENSE
+70.350000,2025-07-15,Transportation,Gas,EXPENSE
+220.450000,2025-07-12,Food,Grocery shopping,EXPENSE
+25.800000,2025-07-18,Food,Restaurant dinner,EXPENSE
+10.990000,2025-07-02,Entertainment,Movie streaming subscription,EXPENSE
+15.000000,2025-07-20,Entertainment,App purchase,EXPENSE
+50000.000000,2025-08-14,Salary,Salary credited,INCOME
